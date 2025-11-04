@@ -1,0 +1,28 @@
+.Header{
+    height: 30px;
+    width: 460px;
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+.sidebar{
+    height: 150px;
+    width: 100px;
+    border: 2px solid black;
+    padding: 10px;
+    float: left;
+    text-align: center;
+}
+.content{
+    height: 150px;
+    width: 460px;
+    border: 2px solid black;
+    padding: 10px;;
+    text-align: center;
+}
+.footer{
+    height: 30px;
+    width: 460px;
+    border: 2px solid black;
+    padding: 10px;
+}

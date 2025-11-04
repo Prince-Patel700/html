@@ -1,0 +1,17 @@
+h1{
+    color: red;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-decoration: underline;
+    text-shadow: 2px 2px 5px rgb(107, 74, 103) ;
+}
+p{
+    font-family: Georgia,serif;
+    font-size: 18px;
+    line-height: 1.6;
+    text-indent: 50px;
+    word-spacing: 10px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 5px rgb(222, 16, 16);
+}

@@ -1,0 +1,31 @@
+.header {
+    background-color:black;
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+a{
+    color:white
+}
+.content{
+    background-color: white;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: black;
+}
+body {
+    background-color: rgb(236, 230, 230);
+}
+.Hello{
+    color: black;
+}
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+}

@@ -1,0 +1,14 @@
+input,select,textarea,button{
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+input:hover, select:hover, textarea:hover, button:hover {
+    border-color:  #1b78e3;
+    outline: none;
+    background-color: aquamarine;
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Combine First and last Name</h1>
+    <form>
+        First name: <input type="text" id="fname"><br><br>
+        Last name: <input type="text" id="lname"><br><br>
+        <input type="button" value="Combine" onclick="combineNames()">
+    </form>
+    <script>
+        function combineNames() {
+            let firstName = document.getElementById("fname").value;
+            let lastName = document.getElementById("lname").value;
+            let fullName = firstName + " " + lastName;
+            document.getElementById("result").innerText = "Full Name: " + fullName;
+            alert("Full Name: " + fullName);
+        }
+    </script>
+    <div id="result"></div>
+</body>
+</html>

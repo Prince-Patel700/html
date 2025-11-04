@@ -1,0 +1,19 @@
+/* #one{
+    font-size: 50px;
+    line-height:2px;
+    text-transform: capitalize;
+}   */
+
+*{
+    font-family: "Times New Roman";
+}
+h1{
+    text-transform:capitalize;
+}
+
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 15px;
+}
