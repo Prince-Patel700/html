@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Find square of a number</h3>
+    <script>
+        function squareNumber(num){
+            return num * num;
+        }
+        function getNumberAndSquare(){
+            let numberInput = document.getElementById("numberInput").value;
+            let number = parseFloat(numberInput);
+            if(isNaN(number)){
+                document.getElementById("result").innerHTML = "Please enter a valid number.";
+            }else{
+                let squaredValue = squareNumber(number);
+                document.getElementById("result").innerHTML = "The square of " + number + " is " + squaredValue + ".";
+            }
+        }
+    </script>
+    <input type="text" id="numberInput" placeholder="Enter a number">
+    <button onclick="getNumberAndSquare()">Calculate Square</button>
+    <p id="result"></p>
+</body>
+</html>

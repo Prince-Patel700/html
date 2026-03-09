@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Using JavaScript Popup Functions.</h2>
+    <button onclick="showPopups()">Click Me</button>
+    <p id="result"></p>
+    <script>
+        function showPopups() {
+            const name = prompt("Enter your name:");
+            const age = prompt("Enter your age:");
+            const showMessage = confirm("Do you want to see the message?");
+            if (showMessage) {
+                alert("Hello " + name + ", you are " + age + " years old.");
+            }else{
+                alert("may be next time.");
+            }
+            document.getElementById("result").innerHTML = "Hello " + name + ", you are " + age + " years old.";
+        }
+    </script>
+</body>
+</html>
+</html>

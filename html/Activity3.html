@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Your Name — Profile</title>
+    <style>
+    /* Basic reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.6;
+        color: #111;
+        background: #fff;
+        padding: 28px;
+    }
+
+    /* Page container */
+    .container {
+        max-width: 720px;
+        margin: 0 auto;
+    }
+
+    /* Header */
+    header h1 {
+        font-size: 48px;
+        margin-bottom: 8px;
+        font-weight: 700;
+    }
+    header p.lead {
+        margin-bottom: 18px;
+        font-size: 18px;
+        color: #333;
+    }
+    /* Profile image */
+    .profile-img {
+        width: 190px;
+        height: 190px;
+        object-fit: cover;
+        display: block;
+        margin-bottom: 12px;
+        border-radius: 4px;
+        box-shadow: none;
+    }
+
+    /* simple nav links under image */
+    .nav-links {
+        margin: 6px 0 24px 0;
+    }
+    .nav-links a {
+        margin-right: 16px;
+        text-decoration: underline;
+        color: #0b3b88;
+        font-size: 16px;
+    }
+
+    h2.section-title {
+        font-size: 28px;
+        margin: 18px 0 12px 0;
+    }
+
+    .about,
+    .projects,
+    .contact {
+        margin-bottom: 18px;
+        font-size: 18px;
+    }
+
+    .about img.inline-icon {
+        width: 120px;
+        display: block;
+        margin: 18px 0;
+    }
+
+    .projects ul {
+        margin-top: 8px;
+        margin-left: 0;
+        padding-left: 0;
+        list-style: none;
+    }
+    .projects li {
+        margin-bottom: 14px;
+        font-size: 18px;
+        padding-left: 6px;
+    }
+
+    footer {
+        margin-top: 28px;
+        font-size: 15px;
+        color: #222;
+    }
+
+    /* Responsive */
+    @media (max-width: 520px) {
+        header h1 { font-size: 36px; }
+        .profile-img { width: 160px; height: 160px; }
+        .about img.inline-icon { width: 96px; }
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <header>
+        <h1>Your Name</h1>
+        <p class="lead">Welcome to my personal profile page!</p>
+
+        <img src="https://static.vecteezy.com/system/resources/previews/022/006/519/large_2x/science-background-illustration-scientific-design-flasks-glass-and-chemistry-physics-elements-generative-ai-photo.jpeg" alt="Profile picture" class="profile-img">
+
+        <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a web developer with a passion for creating intuitive and user-friendly websites.
+        </p>
+
+        <!-- Replace 'coder.png' with your smaller illustration image -->
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/030/605/270/small_2x/close-up-hand-programmer-working-on-their-professional-development-types-on-a-laptop-computer-keyboard-coding-language-user-interface-on-screens-generative-ai-free-photo.jpeg" alt="Profile picture" class="profile-img">
+ks-glass-and-chemistry-physics-elements-generative-ai-photo.jpeg" alt="Profile picture" class="profile-img">
+
+        <section id="projects" class="projects">
+        <h2 class="section-title">Projects</h2>
+
+        <ul>
+            <li><strong>Project 1:</strong> Description of the project.</li>
+            <li><strong>Project 2:</strong> Description of the project.</li>
+        </ul>
+        </section>
+
+        <section id="contact" class="contact">
+        <h2 class="section-title">Contact</h2>
+        <p>Feel free to reach out to me through the following channels:</p>
+        <p>Contact: <a href="mailto:hello1@gmail.com">Activity3@gmail.com</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2024 Pro</p>
+    </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resizable Block</title>
+    <style>
+        #block {
+            width: 100px;
+            height: 100px;
+            background-color: #3498db;
+            margin: 20px;
+            transition: all 0.3s ease;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <button onclick="increaseSize()">Increase Size</button>
+        <button onclick="decreaseSize()">Decrease Size</button>
+    </div>
+    <div id="block"></div>
+
+    <script>
+        let size = 100;
+
+        function increaseSize() {
+            size += 20;
+            document.getElementById('block').style.width = size + 'px';
+            document.getElementById('block').style.height = size + 'px';
+        }
+
+        function decreaseSize() {
+            if (size > 20) {
+                size -= 20;
+                document.getElementById('block').style.width = size + 'px';
+                document.getElementById('block').style.height = size + 'px';
+            }
+        }
+    </script>
+</body>
+</html>

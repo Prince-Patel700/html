@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Accessing Object properties</h2>
+    <p id="dot"></p>
+    <p id="bracket"></p>
+    <p id="bracketVariable"></p>
+    <script>
+        const car={make:"Toyota", model:"Corolla", year:2021};
+        document.getElementById("dot").innerHTML= car.make;
+        document.getElementById("bracket").innerHTML= car["year"];
+        let key="model";
+        document.getElementById("bracketVariable").innerHTML= car[key];
+        person.nationality="American";
+        document.getElementById("bracketVariable").innerHTML+= ", Nationality: " + person.nationality;
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2 id="head">Hello DOM CSS</h2>
+    <button onclick="change()">Apply Style for Heading.</button>
+    <p id="hello"><img src="https://images.pexels.com/photos/33072744/pexels-photo-33072744.jpeg" width="550" height="350" style="border-radius:10px" alt=""></p>
+    <button onclick="changeImage()">Apply Style for Image.</button>
+    <script>
+        function change(){
+            const h = document.getElementById('head');
+            h.style.color = 'purple';
+            h.style.backgroundColor = 'yellow';
+            h.style.fontSize = '40px';
+            h.style.border = '2px solid black';
+        }
+        function changeImage(){
+            const img = document.getElementById('hello');
+            img.style.borderRadius = '50%';
+            img.style.border = '5px solid red';
+            img.style.boxShadow = '10px 10px 5px grey';
+            img.style.width = '600px';
+        }
+    </script>
+</body>
+</html>

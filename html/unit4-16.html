@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function greetUser(name){
+            document.write("Hello, " + name + "! Welcome to our website!");
+            
+        }
+        function getNameAndGreet(){
+            let user  = document.getElementById("username").value;
+            if(user === ""){
+                document.getElementById("message").innerHTML = "Please enter your name.";
+            }else{
+                greetUser(user);
+            }
+            
+        }
+    </script>
+</body>
+</html>
+    <h2>Function to Greet User by Name</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="getNameAndGreet()">Greet Me</button>
+    <p id="message"></p>
+</html>

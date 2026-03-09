@@ -6,13 +6,17 @@
     <title>Document</title>
 </head>
 <body>
-    <h2>Display numbers while loop.</h2>
+    <h2>Check if a Number is Positive, Negative, or Zero</h2>
     <script>
-        n = parseInt(prompt());
-        let i = i;
-        while(i<=n){
-            document.write(i + "<br>");
-            i++;
+        let num=parseFloat(prompt("Enter a number: "));
+        if(num > 0){
+            document.write(num + " is a Positive number.");
+        }
+        else if(num < 0){
+            document.write(num + " is a Negative number.");
+        }
+        else{
+            document.write(num + " is a Zero.");
         }
     </script>
 </body>

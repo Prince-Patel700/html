@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="id1">My Heading</h1>
+    <button type="button" onclick="document.getElementById('id1').style.color='skyblue'">Click me</button>
+    <h2>Change the pics on Click left,right,up,down Click.</h2>
+    <img id="slideImage" src="https://images.pexels.com/photos/33072744/pexels-photo-33072744.jpeg"
+        width="550" height="350" style="border-radius:10px">
+
+    <br><br>
+    <button onclick="previousSlide()">Previous</button>
+    <button onclick="nextSlide()">Next</button>
+
+    <script>
+        const images = [
+            "https://images.pexels.com/photos/33072744/pexels-photo-33072744.jpeg",
+            "https://images.pexels.com/photos/29734966/pexels-photo-29734966.jpeg",
+            "https://images.pexels.com/photos/34662852/pexels-photo-34662852.jpeg",
+            "https://images.pexels.com/photos/29640029/pexels-photo-29640029.jpeg"
+        ];
+
+        let index = 0;
+
+        function showImage() {
+            document.getElementById("slideImage").src = images[index];
+        }
+
+        function nextSlide() {
+            index++;
+            if (index >= images.length) index = 0;
+            showImage();
+        }
+
+        function previousSlide() {
+            index--;
+            if (index < 0) index = images.length - 1;
+            showImage();
+        }setInterval(nextSlide, 3000);
+    </script>
+
+</body>
+</html>
+</body>
+</html>
